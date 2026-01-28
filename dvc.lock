@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  process_data:
+    cmd: python src/make_processed.py
+    deps:
+    - path: data/raw/customers.csv
+      hash: md5
+      md5: 5b404a8b91107ded6120d62e8c01668d
+      size: 96
+    - path: params.yaml
+      hash: md5
+      md5: 0770bcd7bdee940de9992e6116b8fc57
+      size: 38
+    - path: src/make_processed.py
+      hash: md5
+      md5: 75d8c2ae27b090fa799c30fbc1f2cba2
+      size: 504
+    outs:
+    - path: data/processed/customers_clean.csv
+      hash: md5
+      md5: 5b404a8b91107ded6120d62e8c01668d
+      size: 96
